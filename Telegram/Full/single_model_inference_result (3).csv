@@ -1,0 +1,2 @@
+experiment,threshold,wound_area_percent,wound_pixel_area,total_pixel_area,mean_probability,mean_uncertainty,boundary_sharpness,inference_time_ms,params_million,model_path
+A3_full_fibowound,0.5,0.792694091796875,2078,262144,0.007916992530226707,0.001082566101104021,0.006332106422632933,232.98089997842908,0.453715,Best_model_wound2_fibonacci_ablation/A5_full_fibowound/best_model.keras
