@@ -1,6 +1,0 @@
-experiment,fold,dice,iou,precision,recall,params,params_million,training_time_sec,model_path
-A5_full_fibowound,1,0.9381922483444214,0.8835801482200623,0.9574352502822876,0.9197075366973877,453715,0.453715,60705.91640615463,Best_model_wound2_fibonacci_ablation\A5_full_fibowound\fold_1\model_best_fold.keras
-A5_full_fibowound,2,0.9475159049034119,0.9002662301063538,0.9619485139846802,0.9335099458694458,453715,0.453715,65599.10499382019,Best_model_wound2_fibonacci_ablation\A5_full_fibowound\fold_2\model_best_fold.keras
-A5_full_fibowound,3,0.9384474754333496,0.8840330243110657,0.9549307227134705,0.9225236177444458,453715,0.453715,69741.56458377838,Best_model_wound2_fibonacci_ablation\A5_full_fibowound\fold_3\model_best_fold.keras
-A5_full_fibowound,4,0.9422765970230103,0.8908534646034241,0.9649180769920349,0.9206733107566833,453715,0.453715,68268.7925195694,Best_model_wound2_fibonacci_ablation\A5_full_fibowound\fold_4\model_best_fold.keras
-A5_full_fibowound,5,0.9234776496887207,0.8578342199325562,0.9448644518852234,0.9030376672744751,453715,0.453715,65235.418112039566,Best_model_wound2_fibonacci_ablation\A5_full_fibowound\fold_5\model_best_fold.keras
