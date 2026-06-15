@@ -1,0 +1,2 @@
+experiment,threshold,wound_area_percent,wound_pixel_area,total_pixel_area,mean_probability,mean_uncertainty,boundary_sharpness,inference_time_ms,params_million,model_path
+A1_fibo_attention_no_golden_skip,0.5,0.754547119140625,1978,262144,0.007557707838714123,0.0010868445970118046,0.005925442557781935,243.5870999470353,0.439891,Best_model_wound2_fibonacci_ablation/A3_fibo_attention/best_model.keras
