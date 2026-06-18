@@ -1,0 +1,8 @@
+Python              : 3.13.9
+NumPy               : 2.4.4
+Pandas              : 3.0.2
+Matplotlib          : 3.10.8
+TensorFlow          : 2.21.0
+Pillow (PIL)        : 12.1.1
+Scikit-Learn        : 1.8.0
+GPU Available       : No (Running on CPU)
