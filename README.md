@@ -13,21 +13,26 @@ The main contributions of this study are as follows:
 5.	We develop a Telegram-based remote monitoring prototype to demonstrate the practical deployment of the proposed model.
 -------------------------------------------------------------------------------
 ## Project Structure
-│── Image                           # Manuscript Raw Images 
-│── Telegram                        # Ablation modules test and result for Telegram monitoring 
-|   │── Attenion                    # No Attention module test
-|   │── Dilation                    # No Dilation module test
-|   │── Full                        # Full module test
-|   │── No Golden Skip              # No Golden skip module test
-│── Training Model Dataset 1        # Training model result on dataset 1
-│── Training Model Dataset 2        # Training model result on dataset 2
-│── Category.xlsx                   # Category testing result following total wound category
-│── Telegram_Wound_Ablatin          # Telegram running server code
-│── WoundFiboCategory.ipynb         # Jupyter running file for FiboWound-UNet category testing
-│── Wound_Comparative_Model.py      # Code of all previuous model
-│── Wound_fibonacci_Dataset1.ipynb  # Training model jupyter file result on dataset 1
-│── Wound_fibonacci_Dataset2.ipynb  # Training model jupyter file result on dataset 2
-└── README.md  
+```text
+FiboWound-UNet/
+│
+├── Image/                          # Manuscript raw images 
+├── Telegram/                       # Ablation modules test and results for Telegram monitoring 
+│   ├── Attention/                  # No Attention module test
+│   ├── Dilation/                   # No Dilation module test
+│   ├── Full/                       # Full module test
+│   └── No_Golden_Skip/             # No Golden skip module test
+│
+├── Training_Model_Dataset_1/       # Training model results on Dataset 1
+├── Training_Model_Dataset_2/       # Training model results on Dataset 2
+│
+├── Category.xlsx                   # Category testing results following total wound category
+├── Telegram_Wound_Ablation.py      # Telegram running server code
+├── WoundFiboCategory.ipynb         # Jupyter file for FiboWound-UNet category testing
+├── Wound_Comparative_Model.py      # Source code of all previous comparative models
+├── Wound_fibonacci_Dataset1.ipynb  # Training model Jupyter notebook for Dataset 1
+├── Wound_fibonacci_Dataset2.ipynb  # Training model Jupyter notebook for Dataset 2
+└── README.md                       # Repository documentation
 
 -------------------------------------------------------------------------------
 ## Installation
