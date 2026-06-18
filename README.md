@@ -1,3 +1,6 @@
+
+<img width="1920" height="1080" alt="1" src="https://github.com/user-attachments/assets/0cda109a-22a5-45c7-bb53-07c8f24c4079" />
+
 # FibonacciWound
 
 The main contributions of this study are as follows:
