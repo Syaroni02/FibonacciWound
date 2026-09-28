@@ -52,7 +52,7 @@ Datasets are not included in this repository.
 Please download and place them under:
 
 Datasets/  
-│── WoundSeg/  
+│── Combine Wound Dataset (CWD-2760)/  
 │── FuSeg Challenge 2021/  
 
 -------------------------------------------------------------------------------
